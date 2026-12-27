@@ -1,4 +1,3 @@
-
 module digital_controller (
     input clk,
     input reset,
