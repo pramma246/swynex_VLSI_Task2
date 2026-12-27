@@ -24,7 +24,10 @@ digital_controller uut (
     .y(y)
 );
 
-initial clk = 0;
+initial begin
+    clk = 0;
+end
+
 always #5 clk = ~clk;
 
 initial begin
